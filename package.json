@@ -1,0 +1,16 @@
+{
+  "name": "ppsu-game-management",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PPSU Game Management - tournament scheduling, check-in, umpire scoring and live viewer, hosted on Netlify.",
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
